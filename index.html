@@ -368,7 +368,7 @@
   <section id="proyectos" class="section">
     <div class="section__header reveal">
       <h2 class="section__title">Proyectos</h2>
-      <p class="section__subtitle">Dos webs propias en producción</p>
+      <p class="section__subtitle">Dos webs en producción y dos repositorios de código público</p>
     </div>
     <div class="projects-grid">
       <article class="project-card reveal reveal-delay-1">
@@ -415,6 +415,53 @@
           </div>
           <div class="project-card__actions">
             <a href="https://www.bilbaoreforma.es" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--icon">Visitar bilbaoreforma.es</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal reveal-delay-3">
+        <div class="project-card__image">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+          </svg>
+        </div>
+        <div class="project-card__content">
+          <h3 class="project-card__title">Migración de Java 8 a Java 21</h3>
+          <p class="project-card__description"><strong>Qué es.</strong> Caso práctico de migración: Spring PetClinic en su estado de marzo de 2020 (Java 8, Spring 5.2, Hibernate 5.4) llevado a Java 21, Spring Boot 3.5 y Hibernate 6, sin perder ningún test. Incluye un informe con los 8 problemas reales que aparecieron por el camino.</p>
+          <p class="project-card__description"><strong>Cómo está hecho.</strong> Un commit por paso con los 62 tests en verde tras cada uno. Se arregló el build roto en JDK 21 (JaCoCo), se pasó de <code>javax</code> a <code>jakarta</code> (63 referencias), se sustituyó Ehcache por Caffeine y se eliminaron 5 ficheros XML de configuración a favor de Spring Boot. Al final se arrancó la aplicación y se probó a mano, lo que destapó un fallo que los tests no veían: <code>/vets.xml</code> devolvía JSON sin ningún error. El informe también detalla lo que no se migró.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">Java 21</span>
+            <span class="tech-badge">Spring Boot 3</span>
+            <span class="tech-badge">Hibernate 6</span>
+            <span class="tech-badge">Jakarta EE</span>
+            <span class="tech-badge">Maven</span>
+            <span class="tech-badge">Migración</span>
+          </div>
+          <div class="project-card__actions">
+            <a href="https://github.com/georgepopadev-max/petclinic-java8-a-java21" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--icon">Ver código e informe</a>
+          </div>
+        </div>
+      </article>
+      <article class="project-card reveal reveal-delay-4">
+        <div class="project-card__image">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+          </svg>
+        </div>
+        <div class="project-card__content">
+          <h3 class="project-card__title">Arquitecturas backend</h3>
+          <p class="project-card__description"><strong>Qué es.</strong> El mismo backend de gestión de pedidos implementado en siete estilos de arquitectura: capas, hexagonal, clean architecture, monolito modular, CQRS, orientada a eventos y microservicios. Sirve para ver qué cambia de verdad entre uno y otro y cuándo elegir cada uno.</p>
+          <p class="project-card__description"><strong>Cómo está hecho.</strong> Java 21 y Spring Boot 3, con 63 tests y el mismo dominio y las mismas reglas en todos los estilos. Cada carpeta tiene su README con diagrama, estructura, pros y contras. La versión orientada a eventos usa RabbitMQ y la de microservicios un gateway con servicios desplegables por separado, ambas con Docker. El README principal incluye una comparativa y una guía para elegir.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">Java 21</span>
+            <span class="tech-badge">Spring Boot 3</span>
+            <span class="tech-badge">Hexagonal</span>
+            <span class="tech-badge">Clean</span>
+            <span class="tech-badge">CQRS</span>
+            <span class="tech-badge">RabbitMQ</span>
+            <span class="tech-badge">Docker</span>
+          </div>
+          <div class="project-card__actions">
+            <a href="https://github.com/georgepopadev-max/arquitecturas-backend" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--icon">Ver código en GitHub</a>
           </div>
         </div>
       </article>
